@@ -128,7 +128,8 @@
     "lastMedicalReview": "Última revisión médica",
     "patientHome": "Mi salud",
     "patientCare": "Mi seguimiento",
-    "patientDescription": "Consulta tus mediciones, alertas y seguimiento médico."
+    "patientDescription": "Consulta tus mediciones, alertas y seguimiento médico.",
+    "emergency": "Emergencia (simulación)"
   },
   "iam": {
     "loginTitle": "Iniciar sesión",
@@ -180,7 +181,7 @@
     "givenName": "Nombres del paciente",
     "familyName": "Apellidos del paciente",
     "age": "Edad",
-    "location": "Ciudad o ubicación",
+    "location": "Dirección del paciente (calle, número y distrito)",
     "displayName": "Cómo llamas a tu paciente (opcional)",
     "careService": "Servicio médico",
     "serviceType": "¿Con quién se atenderá tu paciente?",
@@ -236,5 +237,25 @@
     "fakeRegistryNotice": "Validación con un catálogo ficticio de cinco médicos.",
     "checkLicense": "Validar colegiatura",
     "registryUnavailable": "No se pudo consultar el catálogo. Intenta nuevamente."
+  },
+  "emergency": {
+    "title": "Emergencia del paciente",
+    "description": "Opción de asistencia para la demostración del proyecto.",
+    "action": "Emergencia · demo",
+    "noAddress": "No hay una dirección registrada para este paciente.",
+    "confirmTitle": "¿Activar la simulación de emergencia?",
+    "disclaimer": "Esta es una simulación. No se ha contactado ni enviado una ambulancia real.",
+    "address": "Dirección registrada",
+    "confirm": "Confirmar simulación",
+    "cancel": "Cancelar",
+    "loading": "Consultando estado…",
+    "simulation": "SIMULACIÓN · DEMOSTRACIÓN",
+    "onWay": "La ambulancia está en camino (simulación)",
+    "toAddress": "Destino de demostración:",
+    "finishHint": "El médico puede cerrar esta alerta al finalizar la revisión del paciente.",
+    "finished": "Simulación anterior atendida por el profesional",
+    "loadError": "No se pudo consultar el estado de emergencia.",
+    "sendError": "No se pudo activar la simulación. Intenta nuevamente.",
+    "duplicate": "Ya existe una simulación activa. El estado se actualizará automáticamente."
   }
 }

@@ -1,3 +1,5 @@
+import { EMERGENCY_PORT } from './care/application/emergency.port';
+import { EmergencyHttpService } from './care/infrastructure/emergency-http.service';
 import { OBSERVATIONS_PORT } from './care/application/observations.port';
 import { ObservationsHttpService } from './care/infrastructure/observations-http.service';
 import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
@@ -12,6 +14,7 @@ import { provideTranslateHttpLoader } from '@ngx-translate/http-loader';
 
 export const appConfig: ApplicationConfig = {
   providers: [
+    { provide: EMERGENCY_PORT, useExisting: EmergencyHttpService },
     { provide: OBSERVATIONS_PORT, useExisting: ObservationsHttpService },
     { provide: ENROLLMENT_PORT, useExisting: EnrollmentHttpService },
     provideBrowserGlobalErrorListeners(),

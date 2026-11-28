@@ -1,7 +1,10 @@
+import { interval } from 'rxjs';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { Emergency } from '../../components/emergency/emergency';
 import { Observations } from '../../components/observations/observations';
 import { UserStore } from '../../../../iam/application/user.store';
 import { PatientSummary } from '../../components/patient-summary/patient-summary';
-import { Component, inject, computed, signal } from '@angular/core';
+import { Component, DestroyRef, inject, computed, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
@@ -20,6 +23,7 @@ import { AlertList } from '../../components/alert-list/alert-list';
 import { AuthenticationStore } from '../../../../iam/application/authentication.store';
 @Component({
   imports: [
+    Emergency,
     Observations,
     RouterLink,
     FormsModule,
@@ -143,6 +147,7 @@ export class CareWorkspace {
   readonly familyId = inject(AuthenticationStore).session()?.userId ?? '';
   constructor() {
     this.store.load();
+    interval(15000).pipe(takeUntilDestroyed(inject(DestroyRef))).subscribe(() => this.store.load());
     if (this.role() === 'doctor') this.doctorProfile.load();
   }
   get title() {
