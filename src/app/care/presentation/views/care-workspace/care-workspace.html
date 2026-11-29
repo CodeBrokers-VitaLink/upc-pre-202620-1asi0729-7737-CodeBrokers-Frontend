@@ -54,34 +54,6 @@
         ><small>{{ 'app.patients' | translate }} →</small></a
       >
     </div>
-    <article class="panel">
-      <div class="section-heading">
-        <div>
-          <h2>{{ 'app.alerts' | translate }}</h2>
-          <small>{{ 'app.lastSync' | translate }}: {{ dates.format(store.lastSync()) }}</small>
-        </div>
-        <small>{{ dashboardAlerts().length }} {{ 'app.results' | translate }}</small>
-      </div>
-      <div class="filters compact">
-        <mat-form-field appearance="outline"
-          ><mat-label>{{ 'app.status' | translate }}</mat-label
-          ><mat-select [value]="alertStatus()" (selectionChange)="alertStatus.set($event.value)">
-            @for (s of ['PENDING', 'IN_REVIEW', 'ATTENDED', 'ALL']; track s) {
-              <mat-option [value]="s">{{
-                'app.' + (s === 'ALL' ? 'all' : s) | translate
-              }}</mat-option>
-            }
-          </mat-select></mat-form-field
-        ><mat-form-field appearance="outline"
-          ><mat-label>{{ 'app.priority' | translate }}</mat-label
-          ><mat-select [value]="order()" (selectionChange)="order.set($event.value)"
-            ><mat-option value="priority">{{ 'app.highFirst' | translate }}</mat-option
-            ><mat-option value="recent">{{ 'app.recentFirst' | translate }}</mat-option></mat-select
-          ></mat-form-field
-        >
-      </div>
-      <app-alert-list [alerts]="dashboardAlerts()" role="doctor" [showPatient]="true" />
-    </article>
     <app-patient-directory />
   }
   @if (view() === 'patients') {
