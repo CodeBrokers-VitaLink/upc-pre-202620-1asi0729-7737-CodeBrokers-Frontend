@@ -3,7 +3,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Emergency } from '../../components/emergency/emergency';
 import { Observations } from '../../components/observations/observations';
 import { UserStore } from '../../../../iam/application/user.store';
-import { PatientSummary } from '../../components/patient-summary/patient-summary';
+import { PatientDirectory } from '../../components/patient-directory/patient-directory';
 import { Component, DestroyRef, inject, computed, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -34,7 +34,7 @@ import { AuthenticationStore } from '../../../../iam/application/authentication.
     MatSelectModule,
     MatCheckboxModule,
     AlertList,
-    PatientSummary,
+    PatientDirectory,
 
   ],
   templateUrl: './care-workspace.html',

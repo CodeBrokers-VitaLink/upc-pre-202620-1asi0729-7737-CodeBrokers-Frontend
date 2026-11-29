@@ -54,7 +54,6 @@
         ><small>{{ 'app.patients' | translate }} →</small></a
       >
     </div>
-    <app-patient-summary />
     <article class="panel">
       <div class="section-heading">
         <div>
@@ -83,6 +82,7 @@
       </div>
       <app-alert-list [alerts]="dashboardAlerts()" role="doctor" [showPatient]="true" />
     </article>
+    <app-patient-directory />
   }
   @if (view() === 'patients') {
     <div class="panel filters">

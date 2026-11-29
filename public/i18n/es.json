@@ -257,5 +257,25 @@
     "loadError": "No se pudo consultar el estado de emergencia.",
     "sendError": "No se pudo activar la simulación. Intenta nuevamente.",
     "duplicate": "Ya existe una simulación activa. El estado se actualizará automáticamente."
+  },
+  "directory": {
+    "title": "Pacientes asignados",
+    "description": "Todos tus pacientes, incluso si todavía no tienen alertas.",
+    "search": "Buscar por nombre o código",
+    "priority": "Prioridad de revisión",
+    "all": "Todas las prioridades",
+    "danger": "Alta prioridad",
+    "warning": "Requiere revisión",
+    "normal": "Dentro de rango",
+    "unknown": "Sin datos suficientes",
+    "ALL": "Todos los estados",
+    "PENDING": "Pendiente",
+    "IN_REVIEW": "En revisión",
+    "ATTENDED": "Alertas atendidas",
+    "NO_ALERTS": "Sin alertas",
+    "detail": "Ver paciente",
+    "more": "Mostrar más pacientes",
+    "empty": "No hay pacientes que coincidan con estos filtros.",
+    "context": "Ordenados por prioridad. Se consideran las alertas abiertas y las últimas mediciones; el indicador no es un diagnóstico."
   }
 }

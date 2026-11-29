@@ -7,8 +7,8 @@ import { LocalizedDateService } from '../../../../shared/i18n/localized-date.ser
 @Component({
  selector:'app-notifications',
  template:`
- <button class="notification-heart" type="button" (click)="toggle()" [attr.aria-expanded]="open()" [attr.aria-label]="'Notificaciones de observaciones médicas: ' + unread() + ' sin leer'">
-   <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 27S3 19 3 10.5C3 3.8 12 1.8 16 8c4-6.2 13-4.2 13 2.5C29 19 16 27 16 27Z" fill="currentColor"/><path d="M8 15h5l2-5 3 11 2-6h4" fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <button class="notification-trigger" type="button" (click)="toggle()" [attr.aria-expanded]="open()" [attr.aria-label]="'Notificaciones de observaciones médicas: ' + unread() + ' sin leer'">
+   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z"/><path d="M10 21h4M12 2V1"/></svg>
    @if (unread()) { <span class="unread-count">{{ unread() > 99 ? '99+' : unread() }}</span> }
  </button>
  @if(open()){
@@ -25,8 +25,8 @@ import { LocalizedDateService } from '../../../../shared/i18n/localized-date.ser
  }`,
  styles:[`
  :host{position:relative}
- .notification-heart{position:relative;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#eaf6f0;border-color:#c7e1d6;color:#087b63;padding:9px;transition:background .15s,transform .15s}
- .notification-heart:hover{background:#d9eee4;transform:translateY(-1px)}.notification-heart:focus-visible{outline:3px solid #087b63;outline-offset:3px}.notification-heart svg{width:28px;height:28px}
+ .notification-trigger{position:relative;display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:#f5faf7;border-color:#c7e1d6;color:#087b63;padding:9px;transition:background .15s}
+ .notification-trigger:hover{background:#d9eee4}.notification-trigger:focus-visible{outline:3px solid #087b63;outline-offset:3px}.notification-trigger svg{width:24px;height:24px}
  .unread-count{position:absolute;top:-5px;right:-6px;min-width:19px;height:19px;padding:0 3px;box-sizing:border-box;display:grid;place-items:center;border-radius:12px;background:#087b63;border:2px solid white;color:white;font-size:10px;font-weight:700}
  button{font:inherit;cursor:pointer;border:1px solid #cbd9df;border-radius:8px;padding:10px;background:white;color:#174b56}
  .notices{position:absolute;right:0;top:48px;width:min(360px,85vw);max-height:65vh;overflow:auto;background:white;box-shadow:0 10px 30px #1234;border:1px solid #dae4e8;border-radius:12px;padding:16px;z-index:50}

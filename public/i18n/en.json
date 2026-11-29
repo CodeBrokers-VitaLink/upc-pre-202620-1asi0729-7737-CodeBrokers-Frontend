@@ -257,5 +257,25 @@
     "loadError": "Unable to check emergency status.",
     "sendError": "Unable to activate the simulation. Please try again.",
     "duplicate": "A simulation is already active. Its status will refresh automatically."
+  },
+  "directory": {
+    "title": "Assigned patients",
+    "description": "All your patients, including those without alerts.",
+    "search": "Search by name or ID",
+    "priority": "Review priority",
+    "all": "All priorities",
+    "danger": "High priority",
+    "warning": "Needs review",
+    "normal": "Within range",
+    "unknown": "Insufficient data",
+    "ALL": "All statuses",
+    "PENDING": "Pending",
+    "IN_REVIEW": "In review",
+    "ATTENDED": "Alerts attended",
+    "NO_ALERTS": "No alerts",
+    "detail": "View patient",
+    "more": "Show more patients",
+    "empty": "No patients match these filters.",
+    "context": "Sorted by priority using open alerts and the latest measurements. The indicator is not a diagnosis."
   }
 }
