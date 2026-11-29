@@ -128,7 +128,8 @@
     "lastMedicalReview": "Latest medical review",
     "patientHome": "My health",
     "patientCare": "My care",
-    "patientDescription": "View your measurements, alerts and medical follow-up."
+    "patientDescription": "View your measurements, alerts and medical follow-up.",
+    "emergency": "Emergency (simulation)"
   },
   "iam": {
     "loginTitle": "Sign in",
@@ -180,7 +181,7 @@
     "givenName": "Patient’s given names",
     "familyName": "Patient’s family names",
     "age": "Age",
-    "location": "City or location",
+    "location": "Patient address (street, number and district)",
     "displayName": "What you call your patient (optional)",
     "careService": "Medical service",
     "serviceType": "Who will provide care for your patient?",
@@ -236,5 +237,45 @@
     "fakeRegistryNotice": "Validation uses a fictional registry of five doctors.",
     "checkLicense": "Validate license",
     "registryUnavailable": "Unable to check the registry. Please try again."
+  },
+  "emergency": {
+    "title": "Patient emergency",
+    "description": "Assistance option for the project demonstration.",
+    "action": "Emergency · demo",
+    "noAddress": "This patient has no registered address.",
+    "confirmTitle": "Activate the emergency simulation?",
+    "disclaimer": "This is a simulation. No real ambulance has been contacted or dispatched.",
+    "address": "Registered address",
+    "confirm": "Confirm simulation",
+    "cancel": "Cancel",
+    "loading": "Checking status…",
+    "simulation": "SIMULATION · DEMONSTRATION",
+    "onWay": "The ambulance is on its way (simulation)",
+    "toAddress": "Demonstration destination:",
+    "finishHint": "The doctor can close this alert when completing the patient review.",
+    "finished": "Previous simulation attended by the professional",
+    "loadError": "Unable to check emergency status.",
+    "sendError": "Unable to activate the simulation. Please try again.",
+    "duplicate": "A simulation is already active. Its status will refresh automatically."
+  },
+  "directory": {
+    "title": "Assigned patients",
+    "description": "All your patients, including those without alerts.",
+    "search": "Search by name or ID",
+    "priority": "Review priority",
+    "all": "All priorities",
+    "danger": "High priority",
+    "warning": "Needs review",
+    "normal": "Within range",
+    "unknown": "Insufficient data",
+    "ALL": "All statuses",
+    "PENDING": "Pending",
+    "IN_REVIEW": "In review",
+    "ATTENDED": "Alerts attended",
+    "NO_ALERTS": "No alerts",
+    "detail": "View patient",
+    "more": "Show more patients",
+    "empty": "No patients match these filters.",
+    "context": "Sorted by priority using open alerts and the latest measurements. The indicator is not a diagnosis."
   }
 }
