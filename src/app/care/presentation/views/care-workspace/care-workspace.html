@@ -54,7 +54,6 @@
         ><small>{{ 'app.patients' | translate }} →</small></a
       >
     </div>
-    <app-patient-summary />
     <article class="panel">
       <div class="section-heading">
         <div>
@@ -83,6 +82,7 @@
       </div>
       <app-alert-list [alerts]="dashboardAlerts()" role="doctor" [showPatient]="true" />
     </article>
+    <app-patient-directory />
   }
   @if (view() === 'patients') {
     <div class="panel filters">
@@ -148,6 +148,7 @@
           <strong class="big-number">{{ openAlerts().length }}</strong>
         </div>
       </article>
+      <app-emergency [patientId]="p.id" [address]="p.location" />
       <app-observations [patientId]="p.id" />
       <div class="wellbeing" [class.attention]="needsAttention()">
         <strong>{{
@@ -330,6 +331,7 @@
 
   @if (patient(); as p) {
     @if (view() !== 'patients' && view() !== 'network' && view() !== 'dashboard') {
+      <app-emergency [patientId]="p.id" [address]="p.location" />
       <app-observations [patientId]="p.id" [doctor]="role() === 'doctor'" />
     }
   }

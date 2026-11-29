@@ -7,7 +7,10 @@ import { LocalizedDateService } from '../../../../shared/i18n/localized-date.ser
 @Component({
  selector:'app-notifications',
  template:`
- <button type="button" (click)="toggle()" [attr.aria-expanded]="open()" aria-label="Notificaciones de observaciones médicas">🔔 <span>{{ unread() }}</span></button>
+ <button class="notification-trigger" type="button" (click)="toggle()" [attr.aria-expanded]="open()" [attr.aria-label]="'Notificaciones de observaciones médicas: ' + unread() + ' sin leer'">
+   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z"/><path d="M10 21h4M12 2V1"/></svg>
+   @if (unread()) { <span class="unread-count">{{ unread() > 99 ? '99+' : unread() }}</span> }
+ </button>
  @if(open()){
   <section class="notices" aria-label="Notificaciones">
    <h2>Notificaciones</h2>
@@ -21,7 +24,11 @@ import { LocalizedDateService } from '../../../../shared/i18n/localized-date.ser
   </section>
  }`,
  styles:[`
- :host{position:relative}button{font:inherit;cursor:pointer;border:1px solid #cbd9df;border-radius:8px;padding:10px;background:white;color:#174b56}
+ :host{position:relative}
+ .notification-trigger{position:relative;display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:#f5faf7;border-color:#c7e1d6;color:#087b63;padding:9px;transition:background .15s}
+ .notification-trigger:hover{background:#d9eee4}.notification-trigger:focus-visible{outline:3px solid #087b63;outline-offset:3px}.notification-trigger svg{width:24px;height:24px}
+ .unread-count{position:absolute;top:-5px;right:-6px;min-width:19px;height:19px;padding:0 3px;box-sizing:border-box;display:grid;place-items:center;border-radius:12px;background:#087b63;border:2px solid white;color:white;font-size:10px;font-weight:700}
+ button{font:inherit;cursor:pointer;border:1px solid #cbd9df;border-radius:8px;padding:10px;background:white;color:#174b56}
  .notices{position:absolute;right:0;top:48px;width:min(360px,85vw);max-height:65vh;overflow:auto;background:white;box-shadow:0 10px 30px #1234;border:1px solid #dae4e8;border-radius:12px;padding:16px;z-index:50}
  h2{font-size:18px}.notice{display:block;width:100%;text-align:left;margin:8px 0}.unread{background:#e5f5f3;font-weight:600}small{display:block;margin-top:6px;font-weight:400}
  `]
