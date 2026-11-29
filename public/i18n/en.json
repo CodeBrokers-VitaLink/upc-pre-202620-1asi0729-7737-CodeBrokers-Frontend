@@ -129,7 +129,8 @@
     "patientHome": "My health",
     "patientCare": "My care",
     "patientDescription": "View your measurements, alerts and medical follow-up.",
-    "emergency": "Emergency (simulation)"
+    "emergency": "Emergency alert",
+    "ambulanceRequest": "Ambulance request"
   },
   "iam": {
     "loginTitle": "Sign in",
@@ -239,24 +240,24 @@
     "registryUnavailable": "Unable to check the registry. Please try again."
   },
   "emergency": {
-    "title": "Patient emergency",
-    "description": "Assistance option for the project demonstration.",
-    "action": "Emergency · demo",
+    "title": "Emergency assistance",
+    "action": "Request ambulance",
     "noAddress": "This patient has no registered address.",
-    "confirmTitle": "Activate the emergency simulation?",
-    "disclaimer": "This is a simulation. No real ambulance has been contacted or dispatched.",
+    "confirmTitle": "Register an ambulance request?",
     "address": "Registered address",
-    "confirm": "Confirm simulation",
+    "confirm": "Register request",
     "cancel": "Cancel",
     "loading": "Checking status…",
-    "simulation": "SIMULATION · DEMONSTRATION",
-    "onWay": "The ambulance is on its way (simulation)",
-    "toAddress": "Demonstration destination:",
-    "finishHint": "The doctor can close this alert when completing the patient review.",
-    "finished": "Previous simulation attended by the professional",
-    "loadError": "Unable to check emergency status.",
-    "sendError": "Unable to activate the simulation. Please try again.",
-    "duplicate": "A simulation is already active. Its status will refresh automatically."
+    "onWay": "Ambulance request registered",
+    "toAddress": "Patient address:",
+    "finished": "Previous request attended",
+    "loadError": "Unable to check the ambulance request.",
+    "sendError": "Unable to register the request. Please try again.",
+    "duplicate": "Unable to register: check for a critical condition and an existing active request.",
+    "confirmDescription": "The request will be recorded for this address. Dispatch must be confirmed by the ambulance service.",
+    "registered": "REQUEST REGISTERED",
+    "pendingDispatch": "Awaiting confirmation from the ambulance service.",
+    "doctorOnly": "Only the assigned doctor can register the request."
   },
   "directory": {
     "title": "Assigned patients",
