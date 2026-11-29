@@ -1,2 +1,2 @@
 export type RecordType =
-  'heartRate' | 'oxygen' | 'bloodPressure' | 'glucose' | 'followUp' | 'note' | 'help' | 'emergency';
+  'heartRate' | 'oxygen' | 'bloodPressure' | 'glucose' | 'followUp' | 'note' | 'help' | 'emergency' | 'ambulanceRequest';
