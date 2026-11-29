@@ -7,4 +7,5 @@ export interface EmergencySimulation {
   raisedAt: string;
   status: AlertStatus;
   simulation: boolean;
+  dispatchStatus?: 'REGISTERED';
 }

@@ -129,7 +129,8 @@
     "patientHome": "Mi salud",
     "patientCare": "Mi seguimiento",
     "patientDescription": "Consulta tus mediciones, alertas y seguimiento médico.",
-    "emergency": "Emergencia (simulación)"
+    "emergency": "Alerta de emergencia",
+    "ambulanceRequest": "Solicitud de ambulancia"
   },
   "iam": {
     "loginTitle": "Iniciar sesión",
@@ -239,24 +240,24 @@
     "registryUnavailable": "No se pudo consultar el catálogo. Intenta nuevamente."
   },
   "emergency": {
-    "title": "Emergencia del paciente",
-    "description": "Opción de asistencia para la demostración del proyecto.",
-    "action": "Emergencia · demo",
+    "title": "Asistencia de emergencia",
+    "action": "Solicitar ambulancia",
     "noAddress": "No hay una dirección registrada para este paciente.",
-    "confirmTitle": "¿Activar la simulación de emergencia?",
-    "disclaimer": "Esta es una simulación. No se ha contactado ni enviado una ambulancia real.",
+    "confirmTitle": "¿Registrar una solicitud de ambulancia?",
     "address": "Dirección registrada",
-    "confirm": "Confirmar simulación",
+    "confirm": "Registrar solicitud",
     "cancel": "Cancelar",
     "loading": "Consultando estado…",
-    "simulation": "SIMULACIÓN · DEMOSTRACIÓN",
-    "onWay": "La ambulancia está en camino (simulación)",
-    "toAddress": "Destino de demostración:",
-    "finishHint": "El médico puede cerrar esta alerta al finalizar la revisión del paciente.",
-    "finished": "Simulación anterior atendida por el profesional",
-    "loadError": "No se pudo consultar el estado de emergencia.",
-    "sendError": "No se pudo activar la simulación. Intenta nuevamente.",
-    "duplicate": "Ya existe una simulación activa. El estado se actualizará automáticamente."
+    "onWay": "Solicitud de ambulancia registrada",
+    "toAddress": "Dirección del paciente:",
+    "finished": "Solicitud anterior atendida",
+    "loadError": "No se pudo consultar la solicitud de ambulancia.",
+    "sendError": "No se pudo registrar la solicitud. Intenta nuevamente.",
+    "duplicate": "No se pudo registrar: comprueba que exista una condición crítica y que no haya otra solicitud activa.",
+    "confirmDescription": "La solicitud quedará registrada para esta dirección. El despacho debe ser confirmado por el servicio de ambulancias.",
+    "registered": "SOLICITUD REGISTRADA",
+    "pendingDispatch": "Pendiente de confirmación del servicio de ambulancias.",
+    "doctorOnly": "Solo el médico asignado puede registrar la solicitud."
   },
   "directory": {
     "title": "Pacientes asignados",
